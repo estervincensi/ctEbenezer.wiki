@@ -1,6 +1,5 @@
 # Documentação do Sistema  
  - [Documento de Visão](./documento_visao)
- - [Diagramas](./diagrama_caso_de_uso)
  - [Regras de Negócio e Mensagens do Sistema](./regras_mensagens)
  - [Requisitos Não Funcionais](./requisitos_nao_funcionais)
 
