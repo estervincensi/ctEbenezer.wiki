@@ -6,10 +6,10 @@ A visão do sistema documenta o ambiente geral de processos desenvolvidos para o
 O Documento de Visão documenta as necessidades e funcionalidades do sistema_  
 
 ## 2. Descrição do Problema  
- O problema de **DESCREVER O PROBLEMA**  
- Afeta **OS INTERESSADOS AFETADOS PELO PROBLEMA**  
- e seu impacto é **QUAL É O IMPACTO DO PROBLEMA?**  
- e uma solução de sucesso seria **LISTE ALGUNS DOS BENEFÍCIOS CHAVES DESSA SOLUÇÃO**
+ O problema de não existir uma ferramenta gratuita para auxiliar no gerenciamento dos dados de residentes de uma comunidade terapêutica  
+ Afeta  o presidente, a secretária e os residentes da comunidade  
+ e seu impacto é o acúmulo de papéis, pois todo o processo é manual, outro impacto é a perda da rastreabilidade das informações, e também o tempo gasto com análise de fichas dos residentes.  
+ e uma solução de sucesso seria construir uma ferramenta que informatize todo o processo de cadastro, desde a entrada de um residente até a sua saída, gerando atestados necessários e estatísticas sobre a comunni
 
 
 
@@ -17,25 +17,32 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 
 ### Cliente  
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, garantir que o sistema será mantido, garantir que terá demanda de mercado, aprovação de fundos, etc._   
+ 1. **Nome**: Presidente  
+   - **Descrição**: pessoa que coordena a CT  
+   - **Responsabilidades**: participar do processo de análise de requisitos, informando ao analista as suas necessidades.     
 
 ### Time de Desenvolvimento
 
- 1. **Nome**: _Nome do tipo da Parte Interessada_  
-   - **Descrição**: _Breve descrição da parte interessada_  
-   - **Responsabilidades**: _ Descrição das responsabilidades das partes interessadas com relação ao sistema como, por exemplo, quem será responsável pelo gerenciamento do projeto, análise, desenvolvimento, etc_   
+ 1. **Nome**: Desenvolvedor  
+   - **Descrição**: pessoa que codifica o sistema  
+   - **Responsabilidades**: responsável pela codificação do sistema.     
 
+ 2. **Nome**: Testador  
+   - **Descrição**: pessoa que testa o sistema  
+   - **Responsabilidades**: responsável pelos testes do sistema.  
+
+ 3. **Nome**: Analista  
+   - **Descrição**: pessoa que faz análise do sistema  
+   - **Responsabilidades**: responsável pela análise e documentação do sistema.  
 
 ## 4. Descrição do Produto  
- Para **CONSUMIDOR FINAL**  
- Que **DECLARAÇÃO DA NECESSIDADE E OPORTUNIDADE**  
- O **NOME DO PRODUTO**  
- É UM **CATEGORIA DO PRODUTO**  
- Que **DECLARAÇÃO DO BENEFÍCIO CHAVE; ISTO É, COMPARADO AOS OUTROS PRODUTOS, POR QUE SERIA MELHOR COMPRAR ESTE OU DESENVOLVER ESSA SOLUÇÃO?**  
- Ao contrário **CONCORRENTES NO MERCADO**  
- Nosso produto **DECLARAÇÃO DO QUE ELE SE DIFERENCIA DOS DEMAIS**  
+ Para a Comunidade Terapêutica Ebenézer  
+ Que necessita de uma ferramenta para gerenciar cadastro de residentes e gerar atestados e estatísticas,  
+ O   Residentes Ebenézer
+ É UM sistema web  
+ Que faz o cadastro dos residentes, juntamente com opções para estatísticas sobre a comunidade, ou sobre os residentes, gerando também atestados de desligamento da comunidade ou atestado de permanência.  
+ Ao contrário do "Software para Comunidade Terapêutica 2.8"  
+ Nosso produto é totalmente gratuito.  
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
@@ -53,16 +60,15 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
 Computador desktop ou notebook com:
 - Processador: Core i3 2.30 Ghz ou superior
 - Tela de 14" ou acima com resolução a partir de 1024 x 768
-- Memória RAM de 4GB 
+- Memória RAM de 4GB ou sup
 - HD a partir de 500GB 
 - Placa de vídeo integrada
 - Placa de rede / wireless;  
-Impressora multifunctional laser
 
 ### Software
 - Sistema Operacional: Windows 7 ou versões mais recentes;
 - Pacote Microsoft Office 2010
-- Navegador: Chrome ou Firefox
+- Navegador: Google Chrome ou Firefox
 
 ### Rede
 - Internet: banda de transmissão da rede no mínimo, 2 Mbps para download e 700KBps para upload. 
@@ -75,11 +81,9 @@ Impressora multifunctional laser
 site confiável.
 
 ## 7. Restrições  
-Sistema será suportado  pelos navegadores Firefox, Chrome e Internet Explorer 8.
+Sistema será suportado  pelos navegadores Firefox e Google Chrome.
 
 Sistema necessita da Jre 1.8 para realizar o deploy em ambiente de produção e de desenvolvimento.
 
 Necessita ter Spring Framework para funcionar o sistema.
-
-Sistema comporta dispositivos com diferentes tamanhos de tela.
 
