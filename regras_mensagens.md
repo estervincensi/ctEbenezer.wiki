@@ -48,8 +48,15 @@ A listagem dos residentes deverá ser em formato de tabela, sendo as colunas na 
 ### RNG009
 O e-mail que será enviado ao presidente deverá ter as seguintes informações: Nome do residente, data atual, e tipo de alteração (cadastro, edição, reingresso ou desligamento). 
 
+<a name="rng010"/> 
+
 ### RNG010
 O atestado de alta deverá conter as seguintes informações: nome do residente, data de entrada, tempo de internação e data de saída.
+
+<a name="rng011"/> 
+
+### RNG011
+Caso não tenham residentes cadastrados o sistema deverá mostrar uma mensagem. ([MSG005](#msg005))
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
@@ -73,3 +80,8 @@ Deseja reingressar o residente? (**Confirmação**)
 
 ### MSG004:  
 Nenhum residente encontrado com o termo pesquisado (**Notificação**)  
+
+<a name="msg005"/>  
+
+### MSG005:  
+Não há residentes cadastrados (**Notificação**)  
