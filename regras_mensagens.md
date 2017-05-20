@@ -15,40 +15,40 @@ O sistema deve alterar a data de entrada para o dia atual, e a data de saída de
 
 <a name="rng003"/> 
 
-###RNG003
+### RNG003
 O sistema deve salvar no campo observações a antiga data quando um residente reingressar.
 
 <a name="rng004"/> 
 
-###RNG004
+### RNG004
 Caso tenha uma data de saída cadastrada, o sistema deverá ter opção para desligar residente, caso contrário deverá ter a opção reingressar.
 
 <a name="rng005"/> 
 
-###RNG005
+### RNG005
 Os seguintes campos serão obrigatórios: nome, data de nascimento, naturalidade, estado civil, rua, numero, bairro, cidade, reponsável e telefone do reponsável.
 
 <a name="rng006"/> 
 
-###RNG006
+### RNG006
 Os seguintes campos não poderão ser editados: nome, data de nascimento e naturalidade.
 
 <a name="rng007"/> 
 
-###RNG007
+### RNG007
 Caso não existam usuários cadastrados com o termo digitado, o sistema deverá mostrar uma mensagem.([MSG004](./regras_mensagens#msg004))
 
 <a name="rng008"/> 
 
-###RNG008
+### RNG008
 A listagem dos residentes deverá ser em formato de tabela, sendo as colunas na seguinte ordem: Nome, data de entrada, data de saída, editar e Desligar/Reingressar.
 
 <a name="rng009"/> 
 
-###RNG009
+### RNG009
 O e-mail que será enviado ao presidente deverá ter as seguintes informações: Nome do residente, data atual, e tipo de alteração (cadastro, edição, reingresso ou desligamento). 
 
-###RNG010
+### RNG010
 O atestado de alta deverá conter as seguintes informações: nome do residente, data de entrada, tempo de internação e data de saída.
 
 ## 2. Mensagens do Sistema  
