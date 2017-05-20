@@ -6,7 +6,50 @@
 <a name="rng001"/> 
    
 ### RNG001     
-A descrição da regra pode ser feita em linguagem natural e obedecendo tipicamente uma tabela de decisão ou um padrão como: se lista_de_condições, então lista_de_ações.
+Os residentes devem ser mostrados em ordem alfabética.
+
+<a name="rng002"/> 
+
+### RNG002
+O sistema deve alterar a data de entrada para o dia atual, e a data de saída deverá ficar em branco.  
+
+<a name="rng003"/> 
+
+###RNG003
+O sistema deve salvar no campo observações a antiga data quando um residente reingressar.
+
+<a name="rng004"/> 
+
+###RNG004
+Caso tenha uma data de saída cadastrada, o sistema deverá ter opção para desligar residente, caso contrário deverá ter a opção reingressar.
+
+<a name="rng005"/> 
+
+###RNG005
+Os seguintes campos serão obrigatórios: nome, data de nascimento, naturalidade, estado civil, rua, numero, bairro, cidade, reponsável e telefone do reponsável.
+
+<a name="rng006"/> 
+
+###RNG006
+Os seguintes campos não poderão ser editados: nome, data de nascimento e naturalidade.
+
+<a name="rng007"/> 
+
+###RNG007
+Caso não existam usuários cadastrados com o termo digitado, o sistema deverá mostrar uma mensagem.([MSG004](./regras_mensagens#msg004))
+
+<a name="rng008"/> 
+
+###RNG008
+A listagem dos residentes deverá ser em formato de tabela, sendo as colunas na seguinte ordem: Nome, data de entrada, data de saída, editar e Desligar/Reingressar.
+
+<a name="rng009"/> 
+
+###RNG009
+O e-mail que será enviado ao presidente deverá ter as seguintes informações: Nome do residente, data atual, e tipo de alteração (cadastro, edição, reingresso ou desligamento). 
+
+###RNG010
+O atestado de alta deverá conter as seguintes informações: nome do residente, data de entrada, tempo de internação e data de saída.
 
 ## 2. Mensagens do Sistema  
 <sub>_Mensagens do sistema definem todos os diálogos apresentados na interface com o usuário e podem estar associados a uma ou mais regras de negócio ou casos de uso._</sub>  
@@ -14,5 +57,19 @@ A descrição da regra pode ser feita em linguagem natural e obedecendo tipicame
 <a name="msg001"/>  
 
 ### MSG001:  
-Mensagem a ser apresentada ao usuário (Selecione **Confirmação, Erro, Notificação ou Alerta.**)  
-  
+Escolha a forma que você quer desligar o residente (**Confirmação**)  
+
+<a name="msg002"/>  
+
+### MSG002:  
+Preencha este campo (**Alerta**)  
+
+<a name="msg003"/>  
+
+### MSG003:  
+Deseja reingressar o residente? (**Confirmação**)  
+
+<a name="msg004"/>  
+
+### MSG004:  
+Nenhum residente encontrado com o termo pesquisado (**Notificação**)  
