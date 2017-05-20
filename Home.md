@@ -4,7 +4,7 @@
  - [Requisitos Não Funcionais](./requisitos_nao_funcionais)
 
 ### Especificação de Casos de Uso  
- - [CdU001 - Exemplo](./CdU001-GerenciarAtendimentosPsicologicos)
+ - [CdU001 - Exemplo](./CdU001-ManterResidente)
 
 # Documentação de Implantação
 [Implantação](./implantacao)  
