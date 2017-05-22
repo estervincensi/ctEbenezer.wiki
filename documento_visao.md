@@ -9,7 +9,7 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  O problema de não existir uma ferramenta gratuita para auxiliar no gerenciamento dos dados de residentes de uma comunidade terapêutica  
  Afeta  o presidente, a secretária e os residentes da comunidade  
  e seu impacto é o acúmulo de papéis, pois todo o processo é manual, outro impacto é a perda da rastreabilidade das informações, e também o tempo gasto com análise de fichas dos residentes.  
- e uma solução de sucesso seria construir uma ferramenta que informatize todo o processo de cadastro, desde a entrada de um residente até a sua saída, gerando atestados necessários e estatísticas sobre a comunni
+ e uma solução de sucesso seria construir uma ferramenta que informatize todo o processo de cadastro, desde a entrada de um residente até a sua saída, gerando atestados necessários e estatísticas sobre a comunidade
 
 
 
@@ -42,17 +42,33 @@ O Documento de Visão documenta as necessidades e funcionalidades do sistema_
  É UM sistema web  
  Que faz o cadastro dos residentes, juntamente com opções para estatísticas sobre a comunidade, ou sobre os residentes, gerando também atestados de desligamento da comunidade ou atestado de permanência.  
  Ao contrário do "Software para Comunidade Terapêutica 2.8"  
- Nosso produto é totalmente gratuito.  
+ Nosso produto é totalmente gratuito, e além de cadastrar os dados dos residentes, fornece estatísticas para um melhor gerenciamento da comunidade.  
 
 ## 5. Necessidades e Funcionalidades do Produto  
 
-### 1. Descrição da necessidade do usuário 1   
- - **Benefício**: Critico/Importante/Interessante 
+### 1.Gerenciar Residentes    
+ - **Benefício**: Critico 
  - **Funcionalidades**:  
-    1. Descrição/Nome da Funcionalidade do sistema 1.1  
-       - Atores Envolvidos:  
-    2. Descrição/Nome da Funcionalidade do sistema 1.2  
-       - Atores Envolvidos:  
+    1.1. Manter Residente  
+       - Atores Envolvidos: Secretaria, Presidente  
+    1.2. Visualizar ficha do residente    
+       - Atores Envolvidos: Secretária, Presidente, Residente  
+
+### 2.Gerar Atestados    
+ - **Benefício**: Importante 
+ - **Funcionalidades**:  
+    2.1. Gerar Atestado de Permanência  
+       - Atores Envolvidos: Secretaria, Presidente  
+    2.2. Gerar Atestado de Alta    
+       - Atores Envolvidos: Secretária, Presidente 
+
+### 2.Gerar Relatórios    
+ - **Benefício**: Interessante 
+ - **Funcionalidades**:  
+    2.1. Gerar relatório sobre residentes  
+       - Atores Envolvidos: Presidente  
+    2.2. Gerar relatório sobre a comunidade    
+       - Atores Envolvidos: Presidente 
 
 ## 6. Proposta de Solução Tecnológica Escolhida  
 <sub> _Fornece uma declaração de alto nível sobre as tecnologias envolvidas no projeto, incluindo Hardware, Software, Rede, etc._ </sub>  
