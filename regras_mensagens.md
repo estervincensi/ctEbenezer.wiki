@@ -11,7 +11,7 @@ Os residentes devem ser mostrados em ordem alfabética.
 <a name="rng002"/> 
 
 ### RNG002
-O sistema deve alterar a data de entrada para o dia atual, e a data de saída deverá ficar em branco.  
+Quando um residente reingressar, o sistema deve alterar a data de entrada para o dia atual, e a data de saída deverá ficar em branco.  
 
 <a name="rng003"/> 
 
