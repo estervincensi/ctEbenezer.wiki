@@ -46,7 +46,7 @@ A listagem dos residentes deverá ser em formato de tabela, sendo as colunas na 
 <a name="rng009"/> 
 
 ### RNG009
-O e-mail que será enviado ao presidente deverá ter as seguintes informações: Nome do residente, data atual, e tipo de alteração (cadastro, edição, reingresso ou desligamento). 
+Ao desligar um residente, o sistema deve alterar a data de saída, colocando a data atual. 
 
 <a name="rng010"/> 
 
