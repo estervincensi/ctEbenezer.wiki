@@ -9,7 +9,7 @@
 ## Fluxo Principal de Eventos (listar e desligar residente por desistência):
 
 P1. O usuário solicita pesquisar residente.   
-P2. O sistema mostra lista com todos os residentes cadastrados e com opções de busca.([Tela1](http://ctebenezer.herokuapp.com/prototipo/listarResidentes.htm),[RNG001](./regras_mensagens#RNG001), [RNG004](./regras_mensagens#RNG004),[RNG011](./regras_mensagens#rng011),[MSG005](./regras_mensagens#msg005))  
+P2. O sistema mostra lista com todos os residentes cadastrados e com opções de busca.([Tela1](http://ctebenezer.herokuapp.com/prototipo/listarResidentes.html),[RNG001](./regras_mensagens#RNG001), [RNG004](./regras_mensagens#RNG004),[RNG011](./regras_mensagens#rng011),[MSG005](./regras_mensagens#msg005))  
 P3. O usuário digita o nome do residente.  
 P4. O sistema mostra lista com os residentes que existem cadastrados com aquele termo.([A2](#a2),[RNG007](./regras_mensagens#rng007),[MSG004](./regras_mensagens#msg004),[RNG008](./regras_mensagens#RNG008))  
 P5. O usuário solicita desligar um residente por desistência.([A1](#a1))  
